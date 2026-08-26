@@ -21,25 +21,19 @@
   <title>AyurPulse — AI-Powered Ayurvedic Health Monitoring</title>
 
   <style>
-
     :root {
       --bg: #061712;
       --bg-soft: #081f18;
       --panel: #0b2a20;
       --panel-2: #0d3528;
-
       --green: #00f07a;
       --green-2: #00c968;
       --green-soft: #7ff5b7;
-
       --text: #f4fff9;
       --muted: #a7c0b5;
-
       --line: #185541;
       --line-soft: rgba(24, 85, 65, 0.55);
-
       --shadow: 0 30px 80px rgba(0, 0, 0, 0.45);
-
       --radius: 22px;
       --max: 1160px;
     }
@@ -54,7 +48,6 @@
 
     body {
       margin: 0;
-
       font-family:
         Inter,
         system-ui,
@@ -84,10 +77,8 @@
 
     body::before {
       content: "";
-
       position: fixed;
       inset: 0;
-
       pointer-events: none;
 
       background-image:
@@ -103,12 +94,11 @@
 
       background-size: 50px 50px;
 
-      mask-image:
-        linear-gradient(
-          to bottom,
-          black,
-          transparent 80%
-        );
+      mask-image: linear-gradient(
+        to bottom,
+        black,
+        transparent 80%
+      );
     }
 
     a {
@@ -135,7 +125,6 @@
       z-index: 1000;
 
       background: rgba(6, 23, 18, 0.88);
-
       backdrop-filter: blur(16px);
       -webkit-backdrop-filter: blur(16px);
 
@@ -147,25 +136,21 @@
       margin: auto;
 
       min-height: 72px;
-
       padding: 0 24px;
 
       display: flex;
       align-items: center;
       justify-content: space-between;
-
       gap: 25px;
     }
 
     .brand {
       display: inline-flex;
       align-items: center;
-
       gap: 10px;
 
       font-size: 22px;
       font-weight: 900;
-
       letter-spacing: -0.5px;
     }
 
@@ -186,7 +171,6 @@
         );
 
       color: #042015;
-
       font-size: 18px;
 
       box-shadow:
@@ -200,11 +184,9 @@
     .navlinks {
       display: flex;
       align-items: center;
-
       gap: 26px;
 
       color: var(--muted);
-
       font-size: 14px;
       font-weight: 700;
     }
@@ -221,11 +203,9 @@
       padding: 10px 15px;
 
       border: 1px solid rgba(0, 240, 122, 0.35);
-
       border-radius: 10px;
 
       background: rgba(0, 240, 122, 0.08);
-
       color: var(--green-soft) !important;
     }
 
@@ -240,10 +220,7 @@
       padding: 90px 24px 80px;
 
       display: grid;
-
-      grid-template-columns:
-        1.05fr 0.95fr;
-
+      grid-template-columns: 1.05fr 0.95fr;
       gap: 55px;
 
       align-items: center;
@@ -252,17 +229,14 @@
     .badge {
       display: inline-flex;
       align-items: center;
-
       gap: 8px;
 
       padding: 8px 13px;
 
       border: 1px solid #176044;
-
       border-radius: 999px;
 
       background: #0b2b21;
-
       color: var(--green-soft);
 
       font-size: 13px;
@@ -274,7 +248,6 @@
       height: 7px;
 
       border-radius: 50%;
-
       background: var(--green);
 
       box-shadow:
@@ -284,9 +257,7 @@
     h1 {
       margin: 22px 0 20px;
 
-      font-size:
-        clamp(44px, 6vw, 72px);
-
+      font-size: clamp(44px, 6vw, 72px);
       line-height: 0.98;
 
       letter-spacing: -3px;
@@ -302,14 +273,12 @@
       color: var(--muted);
 
       font-size: 18px;
-
       line-height: 1.75;
     }
 
     .actions {
       display: flex;
       flex-wrap: wrap;
-
       gap: 13px;
 
       margin-top: 30px;
@@ -319,16 +288,13 @@
       min-height: 48px;
 
       display: inline-flex;
-
       align-items: center;
       justify-content: center;
-
       gap: 9px;
 
       padding: 13px 19px;
 
       border-radius: 13px;
-
       border: 1px solid var(--line);
 
       font-size: 14px;
@@ -349,9 +315,7 @@
 
     .btn.primary {
       background: var(--green);
-
       color: #042015;
-
       border-color: var(--green);
 
       box-shadow:
@@ -365,26 +329,22 @@
 
     .btn.secondary {
       background: #0b2b21;
-
       color: #dffff0;
     }
 
     .btn.secondary:hover {
       border-color: #287a5c;
-
       background: #0d3528;
     }
 
     .status {
       display: flex;
       align-items: center;
-
       gap: 9px;
 
       margin-top: 20px;
 
       color: #9ed8bb;
-
       font-size: 13px;
     }
 
@@ -404,20 +364,17 @@
       margin-top: 12px;
 
       color: #78968b;
-
       font-size: 12px;
-
       line-height: 1.6;
     }
 
     /* =========================
-       PHONE PREVIEW
+       PHONE
     ========================= */
 
     .phone-wrap {
       display: flex;
       justify-content: center;
-
       position: relative;
     }
 
@@ -449,21 +406,17 @@
       border-radius: 36px;
 
       background: #020807;
-
       border: 1px solid #1d4e40;
 
       box-shadow: var(--shadow);
 
       transform: rotate(1deg);
 
-      transition:
-        transform 0.3s ease;
+      transition: transform 0.3s ease;
     }
 
     .phone:hover {
-      transform:
-        rotate(0deg)
-        translateY(-5px);
+      transform: rotate(0deg) translateY(-5px);
     }
 
     .phone::before {
@@ -477,11 +430,9 @@
       width: 92px;
       height: 18px;
 
-      transform:
-        translateX(-50%);
+      transform: translateX(-50%);
 
-      border-radius:
-        0 0 13px 13px;
+      border-radius: 0 0 13px 13px;
 
       background: #020807;
 
@@ -490,11 +441,9 @@
 
     .phone img {
       width: 100%;
-
       display: block;
 
       border-radius: 27px;
-
       background: #000;
     }
 
@@ -513,22 +462,17 @@
       margin-bottom: 10px;
 
       color: var(--green);
-
       font-size: 12px;
-
       font-weight: 900;
 
       text-transform: uppercase;
-
       letter-spacing: 1.5px;
     }
 
     .section h2 {
       margin: 0 0 12px;
 
-      font-size:
-        clamp(30px, 4vw, 40px);
-
+      font-size: clamp(30px, 4vw, 40px);
       line-height: 1.1;
 
       letter-spacing: -1.2px;
@@ -538,20 +482,16 @@
       max-width: 780px;
 
       color: var(--muted);
-
       line-height: 1.75;
     }
 
     /* =========================
-       FEATURE CARDS
+       CARDS
     ========================= */
 
     .cards {
       display: grid;
-
-      grid-template-columns:
-        repeat(3, 1fr);
-
+      grid-template-columns: repeat(3, 1fr);
       gap: 18px;
 
       margin-top: 32px;
@@ -570,7 +510,6 @@
         );
 
       border: 1px solid var(--line);
-
       border-radius: var(--radius);
 
       overflow: hidden;
@@ -603,7 +542,6 @@
 
     .card:hover {
       transform: translateY(-5px);
-
       border-color: #287a5c;
     }
 
@@ -616,21 +554,15 @@
 
       border-radius: 14px;
 
-      background:
-        rgba(0, 240, 122, 0.09);
-
-      border:
-        1px solid
-        rgba(0, 240, 122, 0.16);
+      background: rgba(0, 240, 122, 0.09);
+      border: 1px solid rgba(0, 240, 122, 0.16);
 
       color: var(--green);
-
       font-size: 22px;
     }
 
     .card h3 {
       margin: 16px 0 9px;
-
       font-size: 19px;
     }
 
@@ -638,9 +570,7 @@
       margin: 0;
 
       color: var(--muted);
-
       line-height: 1.65;
-
       font-size: 14px;
     }
 
@@ -650,10 +580,7 @@
 
     .steps {
       display: grid;
-
-      grid-template-columns:
-        repeat(4, 1fr);
-
+      grid-template-columns: repeat(4, 1fr);
       gap: 16px;
 
       margin-top: 32px;
@@ -662,14 +589,10 @@
     .step {
       padding: 22px;
 
-      border:
-        1px solid
-        var(--line);
-
+      border: 1px solid var(--line);
       border-radius: 18px;
 
-      background:
-        rgba(11, 42, 32, 0.7);
+      background: rgba(11, 42, 32, 0.7);
     }
 
     .step-number {
@@ -682,17 +605,14 @@
       border-radius: 10px;
 
       background: var(--green);
-
       color: #042015;
 
       font-weight: 900;
-
       font-size: 13px;
     }
 
     .step h3 {
       margin: 15px 0 7px;
-
       font-size: 16px;
     }
 
@@ -700,22 +620,17 @@
       margin: 0;
 
       color: var(--muted);
-
       font-size: 13px;
-
       line-height: 1.6;
     }
 
     /* =========================
-       APP GALLERY
+       GALLERY
     ========================= */
 
     .gallery {
       display: grid;
-
-      grid-template-columns:
-        repeat(3, 1fr);
-
+      grid-template-columns: repeat(3, 1fr);
       gap: 20px;
 
       margin-top: 32px;
@@ -727,11 +642,7 @@
       padding: 10px;
 
       background: #081f18;
-
-      border:
-        1px solid
-        var(--line);
-
+      border: 1px solid var(--line);
       border-radius: 20px;
 
       overflow: hidden;
@@ -743,19 +654,16 @@
 
     .gallery figure:hover {
       transform: translateY(-5px);
-
       border-color: #287a5c;
     }
 
     .gallery img {
       width: 100%;
-
       height: 560px;
 
       display: block;
 
       object-fit: cover;
-
       object-position: top;
 
       border-radius: 14px;
@@ -767,9 +675,7 @@
       padding: 14px 8px 8px;
 
       color: #b9d3c7;
-
       font-size: 13px;
-
       line-height: 1.55;
     }
 
@@ -781,11 +687,8 @@
       margin-top: 32px;
 
       display: flex;
-
       align-items: center;
-
       justify-content: space-between;
-
       gap: 28px;
 
       padding: 35px;
@@ -797,22 +700,16 @@
           #082219
         );
 
-      border:
-        1px solid
-        #1b6b4f;
-
+      border: 1px solid #1b6b4f;
       border-radius: 26px;
 
       box-shadow:
-        0 25px 70px
-        rgba(0, 0, 0, 0.2);
+        0 25px 70px rgba(0, 0, 0, 0.2);
     }
 
     .download-title {
       display: flex;
-
       align-items: center;
-
       gap: 15px;
     }
 
@@ -828,17 +725,14 @@
       border-radius: 16px;
 
       background: var(--green);
-
       color: #042015;
 
       font-size: 24px;
-
       font-weight: 900;
     }
 
     .download h3 {
       margin: 0 0 7px;
-
       font-size: 26px;
     }
 
@@ -846,7 +740,6 @@
       margin: 0;
 
       color: var(--muted);
-
       line-height: 1.6;
     }
 
@@ -854,7 +747,6 @@
       margin-top: 15px;
 
       color: #87a79a;
-
       font-size: 13px;
     }
 
@@ -871,17 +763,12 @@
 
       padding: 17px 20px;
 
-      border-left:
-        3px solid
-        var(--green);
+      border-left: 3px solid var(--green);
 
-      background:
-        rgba(0, 240, 122, 0.045);
+      background: rgba(0, 240, 122, 0.045);
 
       color: #91afa3;
-
       font-size: 12px;
-
       line-height: 1.65;
     }
 
@@ -894,14 +781,11 @@
 
       padding: 34px 24px;
 
-      border-top:
-        1px solid
-        var(--line);
+      border-top: 1px solid var(--line);
 
       color: #78968b;
 
       text-align: center;
-
       font-size: 13px;
     }
 
@@ -909,7 +793,6 @@
       margin-bottom: 7px;
 
       color: #b9d3c7;
-
       font-weight: 800;
     }
 
@@ -918,29 +801,24 @@
     ========================= */
 
     @keyframes pulse {
-
       0% {
         box-shadow:
-          0 0 0 0
-          rgba(0, 240, 122, 0.35);
+          0 0 0 0 rgba(0, 240, 122, 0.35);
       }
 
       70% {
         box-shadow:
-          0 0 0 10px
-          rgba(0, 240, 122, 0);
+          0 0 0 10px rgba(0, 240, 122, 0);
       }
 
       100% {
         box-shadow:
-          0 0 0 0
-          rgba(0, 240, 122, 0);
+          0 0 0 0 rgba(0, 240, 122, 0);
       }
     }
 
     .status-dot {
-      animation:
-        pulse 2s infinite;
+      animation: pulse 2s infinite;
     }
 
     /* =========================
@@ -948,10 +826,8 @@
     ========================= */
 
     @media (max-width: 950px) {
-
       .hero {
         grid-template-columns: 1fr;
-
         text-align: center;
       }
 
@@ -973,33 +849,26 @@
       }
 
       .cards {
-        grid-template-columns:
-          repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
       }
 
       .steps {
-        grid-template-columns:
-          repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
       }
 
       .gallery {
-        grid-template-columns:
-          repeat(2, 1fr);
+        grid-template-columns: repeat(2, 1fr);
       }
 
       .gallery figure:last-child {
         grid-column: 1 / -1;
-
         max-width: 420px;
-
         width: 100%;
-
         margin: auto;
       }
     }
 
     @media (max-width: 720px) {
-
       .navlinks {
         display: none;
       }
@@ -1016,13 +885,11 @@
 
       .gallery figure:last-child {
         grid-column: auto;
-
         max-width: none;
       }
 
       .download {
         flex-direction: column;
-
         align-items: flex-start;
       }
 
@@ -1032,10 +899,8 @@
     }
 
     @media (max-width: 480px) {
-
       .navin {
         min-height: 64px;
-
         padding: 0 18px;
       }
 
@@ -1056,7 +921,6 @@
 
       h1 {
         font-size: 44px;
-
         letter-spacing: -2px;
       }
 
@@ -1089,7 +953,6 @@
         font-size: 23px;
       }
     }
-
   </style>
 </head>
 
@@ -1100,36 +963,24 @@
   ========================= -->
 
   <nav class="nav">
-
     <div class="navin">
 
       <a class="brand" href="#">
-
         <span class="brand-mark">♥</span>
-
         Ayur<span>Pulse</span>
-
       </a>
 
       <div class="navlinks">
 
-        <a href="#about">
-          About
-        </a>
+        <a href="#about">About</a>
 
-        <a href="#features">
-          Features
-        </a>
+        <a href="#features">Features</a>
 
-        <a href="#how">
-          How It Works
-        </a>
+        <a href="#how">How It Works</a>
 
-        <a href="#screens">
-          App
-        </a>
+        <a href="#screens">App</a>
 
-        <!-- EXACT REPOSITORY NAME -->
+        <!-- CORRECT UPPERCASE REPOSITORY -->
         <a
           class="nav-download"
           href="https://github.com/MuraliManavi/AyurPulse-Android/releases/tag/v1.0.0"
@@ -1142,7 +993,6 @@
       </div>
 
     </div>
-
   </nav>
 
 
@@ -1155,43 +1005,25 @@
     <div>
 
       <div class="badge">
-
         <span class="badge-dot"></span>
-
         AI + IoT + Ayurvedic Nadi Assessment
-
       </div>
 
-
       <h1>
-
         Understand health.<br>
-
-        <span>
-          Through the pulse.
-        </span>
-
+        <span>Through the pulse.</span>
       </h1>
 
-
       <p class="hero-text">
-
-        AyurPulse is a wearable health-assessment
-        prototype that connects modern physiological
-        sensing with Ayurvedic Nadi Parikshanam
-        concepts through a mobile application.
-
+        AyurPulse is a wearable health-assessment prototype that
+        connects modern physiological sensing with Ayurvedic
+        Nadi Parikshanam concepts through a mobile application.
       </p>
-
 
       <div class="actions">
 
-        <!--
-          IMPORTANT:
-          Open the verified GitHub release page.
-          The APK is uploaded there as app-debug.apk.
-        -->
-
+        <!-- CORRECT UPPERCASE REPOSITORY -->
+        <!-- OPENS THE VERIFIED RELEASE PAGE -->
         <a
           class="btn primary"
           href="https://github.com/MuraliManavi/AyurPulse-Android/releases/tag/v1.0.0"
@@ -1200,7 +1032,6 @@
         >
           ⬇ Download Android APK
         </a>
-
 
         <a
           class="btn secondary"
@@ -1211,28 +1042,18 @@
 
       </div>
 
-
       <div class="status">
-
         <span class="status-dot"></span>
-
         Android prototype • AyurPulse v1.0.0
-
       </div>
 
-
       <div class="note">
-
-        Prototype build •
-        APK distributed through the official
-        AyurPulse GitHub Release.
-
+        Prototype build • The APK is distributed through the
+        official GitHub release.
       </div>
 
     </div>
 
-
-    <!-- PHONE PREVIEW -->
 
     <div class="phone-wrap">
 
@@ -1240,7 +1061,6 @@
 
       <div class="phone">
 
-        <!-- ROOT FILE — NOT assets/ -->
         <img
           src="app-home.jpeg"
           alt="AyurPulse mobile application home screen"
@@ -1267,19 +1087,14 @@
     </div>
 
     <h2>
-      Technology connected with
-      pulse-based assessment
+      Technology connected with pulse-based assessment
     </h2>
 
     <p class="lead">
-
-      AyurPulse explores an affordable,
-      portable approach to collecting
-      pulse-related signals and physiological
-      measurements, processing the data and
-      presenting an early health assessment
-      through a mobile interface.
-
+      AyurPulse explores an affordable, portable approach to
+      collecting pulse-related signals and physiological
+      measurements, processing the data and presenting an early
+      health assessment through a mobile interface.
     </p>
 
   </section>
@@ -1303,17 +1118,13 @@
     </h2>
 
     <p class="lead">
-
-      The current prototype demonstrates
-      a connected mobile experience around
-      wearable health sensing and structured
+      The current prototype demonstrates a connected mobile
+      experience around wearable health sensing and structured
       Ayurvedic pulse assessment.
-
     </p>
 
 
     <div class="cards">
-
 
       <article class="card">
 
@@ -1326,11 +1137,8 @@
         </h3>
 
         <p>
-
-          Displays heart rate, SpO₂ and
-          temperature values received by
-          the mobile application.
-
+          Displays heart rate, SpO₂ and temperature values
+          received by the mobile application.
         </p>
 
       </article>
@@ -1347,11 +1155,8 @@
         </h3>
 
         <p>
-
-          Provides a dedicated Vata,
-          Pitta and Kapha interface for
-          pulse-based Ayurvedic assessment.
-
+          Provides a dedicated Vata, Pitta and Kapha interface
+          for pulse-based Ayurvedic assessment.
         </p>
 
       </article>
@@ -1368,11 +1173,8 @@
         </h3>
 
         <p>
-
-          Shows a windowed analysis of
-          received data and reports signal
-          quality and Nadi assessment status.
-
+          Shows a windowed analysis of received data and reports
+          signal quality and Nadi assessment status.
         </p>
 
       </article>
@@ -1389,11 +1191,8 @@
         </h3>
 
         <p>
-
-          Designed around a wearable sensing
-          approach for collecting pulse-related
-          physiological signals.
-
+          Designed around a wearable sensing approach for
+          collecting pulse-related physiological signals.
         </p>
 
       </article>
@@ -1410,11 +1209,8 @@
         </h3>
 
         <p>
-
-          Supports the prototype workflow
-          of transferring physiological sensor
-          information to the mobile app.
-
+          Supports the prototype workflow of transferring
+          physiological sensor information to the mobile app.
         </p>
 
       </article>
@@ -1431,15 +1227,11 @@
         </h3>
 
         <p>
-
-          Presents the project vision of
-          combining physiological sensing
-          with structured health-analysis workflows.
-
+          Presents the project vision of combining physiological
+          sensing with structured health-analysis workflows.
         </p>
 
       </article>
-
 
     </div>
 
@@ -1464,16 +1256,12 @@
     </h2>
 
     <p class="lead">
-
-      The prototype follows a simple
-      connected workflow from wearable
-      sensing to mobile health assessment.
-
+      The prototype follows a simple connected workflow from
+      wearable sensing to mobile health assessment.
     </p>
 
 
     <div class="steps">
-
 
       <article class="step">
 
@@ -1486,11 +1274,8 @@
         </h3>
 
         <p>
-
-          Wearable sensors collect
-          pulse-related physiological
+          Wearable sensors collect pulse-related physiological
           signals.
-
         </p>
 
       </article>
@@ -1507,11 +1292,8 @@
         </h3>
 
         <p>
-
-          The prototype transfers
-          sensor information to the
+          The prototype transfers sensor information to the
           mobile application.
-
         </p>
 
       </article>
@@ -1528,11 +1310,8 @@
         </h3>
 
         <p>
-
-          The application processes
-          the received information
-          and presents analysis.
-
+          The application processes the received information and
+          presents analysis.
         </p>
 
       </article>
@@ -1549,15 +1328,11 @@
         </h3>
 
         <p>
-
-          Digital Nadi provides the
-          Vata, Pitta and Kapha
+          Digital Nadi provides the Vata, Pitta and Kapha
           assessment interface.
-
         </p>
 
       </article>
-
 
     </div>
 
@@ -1582,17 +1357,12 @@
     </h2>
 
     <p class="lead">
-
-      Screens from the working
-      Android prototype.
-
+      Screens from the working Android prototype.
     </p>
 
 
     <div class="gallery">
 
-
-      <!-- ROOT FILE -->
       <figure>
 
         <img
@@ -1602,21 +1372,13 @@
         >
 
         <figcaption>
-
-          <strong>
-            Dashboard
-          </strong>
-
-          —
-          vital signs, Digital Nadi
-          and connection status.
-
+          <strong>Dashboard</strong> —
+          vital signs, Digital Nadi and connection status.
         </figcaption>
 
       </figure>
 
 
-      <!-- ROOT FILE -->
       <figure>
 
         <img
@@ -1626,21 +1388,13 @@
         >
 
         <figcaption>
-
-          <strong>
-            Health Analysis
-          </strong>
-
-          —
-          windowed pulse and
-          physiological analysis.
-
+          <strong>Health Analysis</strong> —
+          windowed pulse and physiological analysis.
         </figcaption>
 
       </figure>
 
 
-      <!-- ROOT FILE -->
       <figure>
 
         <img
@@ -1650,19 +1404,11 @@
         >
 
         <figcaption>
-
-          <strong>
-            Digital Nadi
-          </strong>
-
-          —
-          Vata, Pitta and Kapha
-          assessment interface.
-
+          <strong>Digital Nadi</strong> —
+          Vata, Pitta and Kapha assessment interface.
         </figcaption>
 
       </figure>
-
 
     </div>
 
@@ -1687,16 +1433,12 @@
     </h2>
 
     <p class="lead">
-
-      Download the current Android
-      prototype from the official
+      Download the current Android prototype from the official
       AyurPulse GitHub release.
-
     </p>
 
 
     <div class="download">
-
 
       <div class="download-title">
 
@@ -1711,8 +1453,7 @@
           </h3>
 
           <p>
-            Current prototype release —
-            v1.0.0
+            Current prototype release — v1.0.0
           </p>
 
         </div>
@@ -1720,12 +1461,8 @@
       </div>
 
 
-      <!--
-        IMPORTANT:
-        Use the release page instead of the
-        direct asset URL because the direct
-        asset URL was returning 404.
-      -->
+      <!-- CORRECT UPPERCASE REPOSITORY -->
+      <!-- RELEASE PAGE, NOT A LOWERCASE APK URL -->
 
       <a
         class="btn primary"
@@ -1733,35 +1470,25 @@
         target="_blank"
         rel="noopener noreferrer"
       >
-        ⬇ Open APK Release
+        ⬇ Download APK
       </a>
-
 
     </div>
 
 
     <div class="release-info">
 
-      <strong>
-        Current release:
-      </strong>
-
+      <strong>Current release:</strong>
       AyurPulse v1.0.0
 
       <br>
 
-      <strong>
-        Repository:
-      </strong>
-
+      <strong>Repository:</strong>
       MuraliManavi/AyurPulse-Android
 
       <br>
 
-      <strong>
-        APK:
-      </strong>
-
+      <strong>APK:</strong>
       app-debug.apk
 
     </div>
@@ -1769,16 +1496,11 @@
 
     <div class="disclaimer">
 
-      <strong>
-        Prototype notice:
-      </strong>
-
-      AyurPulse is currently a prototype
-      for research and development.
-      The displayed information should not
-      be considered a medical diagnosis or
-      a substitute for professional medical
-      advice.
+      <strong>Prototype notice:</strong>
+      AyurPulse is currently a prototype for research and
+      development. The displayed information should not be
+      considered a medical diagnosis or a substitute for
+      professional medical advice.
 
     </div>
 
@@ -1795,12 +1517,10 @@
       AyurPulse
     </div>
 
-    © 2026 AyurPulse •
-    AI-Powered Ayurvedic Health Monitoring
+    © 2026 AyurPulse • AI-Powered Ayurvedic Health Monitoring
     • Prototype
 
   </footer>
-
 
 </body>
 </html>
